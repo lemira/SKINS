@@ -9,6 +9,16 @@ Participants can start new topics, reply and edit their own messages according t
 
 Each site uses one skin for all visitors. The packages support **Kunena 7.1.0 and 7.1.1** and include English, German, and Russian.
 
+
+## Project Site
+
+The public demo and support site is:
+
+https://treek.support
+
+It contains feature descriptions, screenshots, forum examples, and a feedback forum.
+
+
 - [Choose and order a skin](https://treek.support/get-skin)
 - [Installation, removal, and localization](INSTALLATION.md)
 - [TreeK project](https://github.com/lemira/TREEK)
