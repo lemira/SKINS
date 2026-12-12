@@ -2,7 +2,7 @@
 
 ## Requirements
 
-Install Kunena 7.1.0 or 7.1.1 before installing the skin. Each skin is a Joomla extension package that includes the required TreeK integration. A site runs one skin at a time.
+Install Kunena 7.1.0, 7.1.1, or 7.1.2 before installing the skin. On the Joomla 6.2 series, Kunena 7.1.2 requires Joomla 6.2.2 or later. Each skin is a Joomla extension package that includes the required TreeK integration. A site runs one skin at a time.
 
 If TreeK Free, TreeK Pro, or a different skin is already installed, select Aurelia as the default Kunena template and uninstall the existing Joomla package before installing the new one. To update the same skin, install the updated ZIP over the current version.
 
