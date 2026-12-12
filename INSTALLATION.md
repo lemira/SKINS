@@ -13,6 +13,12 @@ If TreeK Free, TreeK Pro, or a different skin is already installed, select Aurel
 3. In **Plugins**, enable **Treek - Add-on for Kunena Forum** and **System - TreeK integration monitor** if they are disabled.
 4. In **Kunena → Templates**, set **TreeK** as the default template.
 
+## Using the skin
+
+On a desktop, **□** in the tree header restores a maximized tree to a smaller window. Drag the header to move the smaller window. Drag an edge or a corner to resize it. **❐** maximizes it again. On phones the tree fills the browser window.
+
+The skin editor protects attachment tags in the text field. It blocks deleting or replacing a selection that includes part or all of an attachment tag. To remove the tag and its file, click **×** in the red attachment row below the text field. The link in the editor's warning takes you to that button. For a published attachment, the removal takes effect when you save the message.
+
 ## Return to the standard Kunena view
 
 Set **Aurelia** as the default under **Kunena → Templates**. To re-enable the installed skin, select **TreeK** again.
