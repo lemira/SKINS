@@ -22,3 +22,8 @@ It contains feature descriptions, screenshots, forum examples, and a feedback fo
 - [Choose and order a skin](https://treek.support/get-skin)
 - [Installation, removal, and localization](INSTALLATION.md)
 - [TreeK project](https://github.com/lemira/TREEK)
+
+
+## Licence
+
+The Reddit and Lemmy skin packages are distributed under the [GNU General Public License, version 3](https://www.gnu.org/licenses/gpl-3.0.html). Each installation ZIP includes the licence text.
