@@ -1,15 +1,15 @@
 # TreeK Skins for Kunena
 
-TreeK Skins adds a threaded view for working with Kunena topics in Joomla. Open a topic from the regular topic list to read the discussion, reply to posts, and edit your own messages in the tree. Indentation and branch lines show who replied to whom.
+TreeK Skins adds a threaded view for working with Kunena topics in Joomla. Users can open a topic from the regular topic list to read the discussion, reply to posts, and edit their own messages in the tree. Indentation and branch lines show who replied to whom.
 
 - **Reddit-style** uses a light background and rounded branch lines.
 - **Lemmy-style** uses a dark background and straight, coloured branch lines. Replies to the same post share a line of their own colour.
 
-You can collapse branches, expand long posts with **Show full text**, and use **Share** to copy a link that opens the topic tree, scrolls to the selected post, and highlights it. The **𝐊** button opens the topic in the standard Kunena view.
+Users can collapse branches, expand long posts with **Show full text**, and use **Share** to copy a link that opens the topic tree, scrolls to the selected post, and highlights it. The **𝐊** button opens the topic in the standard Kunena view.
 
-The editor opens in **Plain Text** mode. **Rich Text** opens the formatting toolbar, and **Preview** shows the draft before you send it. You can insert an image by URL or upload one from your device. Kunena permissions govern posting, editing, and attachments.
+The editor opens in **Plain Text** mode. **Rich Text** opens the formatting toolbar, and **Preview** shows the draft before it is sent. Users can insert an image by URL or upload one from their devices. Kunena permissions govern posting, editing, and attachments.
 
-On a desktop, you can resize the tree window or drag the smaller window by its header. On a smartphone, the tree fills the visible area of the browser. Administrators can set the width of the tree and the post preview length. Lemmy also has a configurable background colour.
+On a desktop, users can resize the tree window or drag the smaller window by its header. On a smartphone, the tree fills the visible area of the browser. Administrators can set the width of the tree and the post preview length. Lemmy also has a configurable background colour.
 
 ## Installation and updates
 
@@ -19,12 +19,23 @@ Starting with version 3.1.39, the skins have update channels for Joomla 6. Enter
 
 See [Installation, removal, and localisation](INSTALLATION.md).
 
+## Free Demo packages
+
+Free Reddit and Lemmy Demo packages are available on [Get Demo Skin](https://treek.support/get-demo-skin). Administrators can test installation, removal and localization on their Joomla site or a test copy of it.
+
+A demo displays the tree of existing topics and opens the topic, reply and edit forms, including formatting and preview. It has no Submit buttons and does not modify forum content: it cannot save posts or attachments, send thanks, change subscriptions or make other changes. Kunena permissions determine which posts and forms users can access.
+
+Downloading a demo does not require any information about the administrator or the website. A demo can be uninstalled at any time. Select **Aurelia** in **Kunena → Templates** to temporarily stop using the demo and resume normal forum use. The full package of the same style can be installed over its demo.
+
+Feedback is welcome in the [Kunena-Skins forum on treek.support](https://treek.support/forum/kunena-skins).
+
 ## Demo forums and downloads
 
 The [TreeK support site](https://treek.support/) has screenshots, forum examples, and a feedback forum.
 
 - [Try Reddit-style in the sandbox](https://reddit.treek.support/index.php/forum/reddit-sandbox)
 - [Try Lemmy-style in the sandbox](https://lemmy.treek.support/index.php/forum/lemmy-sandbox)
+- [Download a free Demo package](https://treek.support/get-demo-skin)
 - [Choose and order a skin](https://treek.support/get-skin)
 - [TreeK project](https://github.com/lemira/TREEK)
 

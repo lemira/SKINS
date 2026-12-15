@@ -6,6 +6,18 @@ Install Kunena 7.1.0, 7.1.1, or 7.1.2 before installing the skin. On the Joomla 
 
 If TreeK Free, TreeK Pro, or a different skin is already installed, select Aurelia as the default Kunena template and uninstall the existing Joomla package before installing the new one. To update the same skin, install the updated ZIP over the current version.
 
+## Try a Demo package
+
+Download a free Reddit or Lemmy Demo from [Get Demo Skin](https://treek.support/get-demo-skin) to test installation, removal and localization on a Joomla site or a test copy. No information about the administrator or the website is required.
+
+Install the Demo ZIP through **Joomla → System → Install → Extensions**, enable the TreeK plugins, and select **TreeK** in **Kunena → Templates**, as described below for a full skin.
+
+The demo shows existing topic trees and opens the topic, reply and edit forms, including formatting and preview. It has no Submit buttons and does not modify forum content: posts and attachments cannot be saved, and thanks, subscriptions and other forum content cannot be changed. Kunena permissions determine which posts and forms users can access. The language overrides described in [Localization](#localization) can also be tested.
+
+Select **Aurelia** in **Kunena → Templates** to temporarily stop using the demo and resume normal forum use. To remove it completely, uninstall the entire **TreeK Kunena-Skins Demo** package in **Joomla → System → Manage → Extensions**.
+
+If a skin would improve the forum, install the full package of the same style over its demo. Feedback is welcome in the [Kunena-Skins forum on treek.support](https://treek.support/forum/kunena-skins).
+
 ## Install and enable a skin
 
 1. Choose Reddit-style or Lemmy-style on [Get Skin](https://treek.support/get-skin) and download the ZIP after your order is activated.
