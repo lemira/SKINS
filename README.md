@@ -46,7 +46,7 @@ The [TreeK support site](https://treek.support/) has screenshots, forum examples
 - [Try Lemmy-style in the sandbox](https://lemmy.treek.support/index.php/forum/lemmy-sandbox)
 - [Download a free Demo package](https://treek.support/get-demo-skin)
 - [Choose and order a skin](https://treek.support/get-skin)
-- [TreeK project](https://github.com/lemira/TREEK)
+- [TreeK project](https://treek.support/)
 
 ## Licence
 
