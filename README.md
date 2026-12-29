@@ -29,14 +29,14 @@ Downloading a demo does not require any information about the administrator or t
 
 Feedback is welcome in the [Kunena-Skins forum on treek.support](https://treek.support/forum/kunena-skins).
 
-### Version 3.1.43
+### Version 3.1.44
 
 | Package | Download | SHA-256 |
 | --- | --- | --- |
-| Lemmy Full | [Get Skin](https://treek.support/get-skin) | `2b6c6c7a1b48acfdbbae92494804c4308beb2ea2bae8b346f4f6a19ebe6638ad` |
-| Lemmy Demo | [Get Demo Skin](https://treek.support/get-demo-skin) | `d5ac102da54bce297bbfad3752ff9052903b0129fbe1d16a8e2ac48fb5438a16` |
-| Reddit Full | [Get Skin](https://treek.support/get-skin) | `2d2cc621a72a0552fbcbf5954272620bebb51874bbb938bea76958545ca418c6` |
-| Reddit Demo | [Get Demo Skin](https://treek.support/get-demo-skin) | `7f69961898da0e99df80a377018fac03073a3438295e0f2a5abc89520a50e818` |
+| Lemmy Full | [Get Skin](https://treek.support/get-skin) | `7547662cea17f30e69fabaa7b7b297bc3c1f80e173a7892877ef665ca751fa19` |
+| Lemmy Demo | [Get Demo Skin](https://treek.support/get-demo-skin) | `9ff7487c9b2bb7c3fdcaa0bb3627aec5015acdb92cf21302fd01186ab3de84fb` |
+| Reddit Full | [Get Skin](https://treek.support/get-skin) | `dfffb4ddbcdb670a5e74499f0e8353509c498703ec848f6e0ed03b8b97f38fc9` |
+| Reddit Demo | [Get Demo Skin](https://treek.support/get-demo-skin) | `1e38169bf391f2f8756bef99f8db28a4200ba584839026f2df16219a8fe0aaa4` |
 
 ## Demo forums and downloads
 
